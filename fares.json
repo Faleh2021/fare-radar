@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:58 PM بتوقيت الرياض",
+  "updated_at": "2026-12-25 02:49 AM بتوقيت الرياض",
   "origin": "RUH",
   "month": "2027-01",
   "stay_nights": 5,
@@ -29,7 +29,7 @@
         "2027-01-04": {
           "outbound_date": "2027-01-04",
           "return_date": "2027-01-09",
-          "price_sar": 1379,
+          "price_sar": 1471,
           "carrier": "الخطوط الجوية العربية السعودية",
           "stops": 1
         },
@@ -50,14 +50,14 @@
         "2027-01-13": {
           "outbound_date": "2027-01-13",
           "return_date": "2027-01-18",
-          "price_sar": 1597,
+          "price_sar": 1598,
           "carrier": "الخطوط الجوية العربية السعودية",
           "stops": 1
         },
         "2027-01-16": {
           "outbound_date": "2027-01-16",
           "return_date": "2027-01-21",
-          "price_sar": 1487,
+          "price_sar": 1488,
           "carrier": "الخطوط الجوية العربية السعودية",
           "stops": 1
         },
@@ -71,7 +71,7 @@
         "2027-01-22": {
           "outbound_date": "2027-01-22",
           "return_date": "2027-01-27",
-          "price_sar": 1180,
+          "price_sar": 1271,
           "carrier": "الخطوط الجوية العربية السعودية",
           "stops": 1
         },
@@ -92,7 +92,7 @@
         "2027-01-31": {
           "outbound_date": "2027-01-31",
           "return_date": "2027-02-05",
-          "price_sar": 1665,
+          "price_sar": 1666,
           "carrier": "مصر للطيران",
           "stops": 1
         }
@@ -105,7 +105,7 @@
       "best": {
         "outbound_date": "2027-01-31",
         "return_date": "2027-02-05",
-        "price_sar": 750,
+        "price_sar": 751,
         "carrier": "طيران أديل",
         "stops": 0
       },
@@ -120,15 +120,15 @@
         "2027-01-04": {
           "outbound_date": "2027-01-04",
           "return_date": "2027-01-09",
-          "price_sar": 913,
-          "carrier": "طيران أديل",
+          "price_sar": 906,
+          "carrier": "طيران ناس",
           "stops": 0
         },
         "2027-01-07": {
           "outbound_date": "2027-01-07",
           "return_date": "2027-01-12",
-          "price_sar": 1165,
-          "carrier": "طيران ناس",
+          "price_sar": 1192,
+          "carrier": "فلاي بلس",
           "stops": 0
         },
         "2027-01-10": {
@@ -155,8 +155,8 @@
         "2027-01-19": {
           "outbound_date": "2027-01-19",
           "return_date": "2027-01-24",
-          "price_sar": 926,
-          "carrier": "فلاي بلس",
+          "price_sar": 935,
+          "carrier": "طيران أديل",
           "stops": 0
         },
         "2027-01-22": {
@@ -183,7 +183,7 @@
         "2027-01-31": {
           "outbound_date": "2027-01-31",
           "return_date": "2027-02-05",
-          "price_sar": 750,
+          "price_sar": 751,
           "carrier": "طيران أديل",
           "stops": 0
         }
