@@ -1,0 +1,12 @@
+{
+  "origin": "RUH",
+  "month": "2027-01",
+  "stay_nights": 5,
+  "target_sar": 700,
+  "max_stops": 1,
+  "scan_step_days": 3,
+  "destinations": [
+    { "code": "SSH", "label": "شرم الشيخ", "priority": 1 },
+    { "code": "CAI", "label": "القاهرة", "priority": 2 }
+  ]
+}
