@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:58 PM بتوقيت الرياض",
+  "updated_at": "2026-12-26 02:36 AM بتوقيت الرياض",
   "origin": "RUH",
   "month": "2027-01",
   "stay_nights": 5,
@@ -134,22 +134,22 @@
         "2027-01-10": {
           "outbound_date": "2027-01-10",
           "return_date": "2027-01-15",
-          "price_sar": 1137,
-          "carrier": "القاهرة للنقل الجوي",
+          "price_sar": 1172,
+          "carrier": "النيل للطيران",
           "stops": 0
         },
         "2027-01-13": {
           "outbound_date": "2027-01-13",
           "return_date": "2027-01-18",
-          "price_sar": 938,
-          "carrier": "فلاي بلس",
+          "price_sar": 947,
+          "carrier": "طيران أديل",
           "stops": 0
         },
         "2027-01-16": {
           "outbound_date": "2027-01-16",
           "return_date": "2027-01-21",
-          "price_sar": 1027,
-          "carrier": "طيران أديل",
+          "price_sar": 996,
+          "carrier": "العربية للطيران مصر",
           "stops": 0
         },
         "2027-01-19": {
@@ -169,7 +169,7 @@
         "2027-01-25": {
           "outbound_date": "2027-01-25",
           "return_date": "2027-01-30",
-          "price_sar": 965,
+          "price_sar": 938,
           "carrier": "طيران أديل",
           "stops": 0
         },
