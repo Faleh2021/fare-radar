@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 02:10 AM بتوقيت الرياض",
+  "updated_at": "2026-12-27 05:58 AM بتوقيت الرياض",
   "origin": "RUH",
   "month": "2027-01",
   "stay_nights": 5,
@@ -81,20 +81,6 @@
           "price_sar": 1180,
           "carrier": "الخطوط الجوية العربية السعودية",
           "stops": 1
-        },
-        "2027-01-28": {
-          "outbound_date": "2027-01-28",
-          "return_date": "2027-02-02",
-          "price_sar": 1066,
-          "carrier": "الخطوط الجوية العربية السعودية",
-          "stops": 1
-        },
-        "2027-01-31": {
-          "outbound_date": "2027-01-31",
-          "return_date": "2027-02-05",
-          "price_sar": 1666,
-          "carrier": "مصر للطيران",
-          "stops": 1
         }
       }
     },
@@ -102,92 +88,8 @@
       "code": "CAI",
       "label": "القاهرة",
       "priority": 2,
-      "best": {
-        "outbound_date": "2027-01-31",
-        "return_date": "2027-02-05",
-        "price_sar": 751,
-        "carrier": "طيران أديل",
-        "stops": 0
-      },
-      "days": {
-        "2027-01-01": {
-          "outbound_date": "2027-01-01",
-          "return_date": "2027-01-06",
-          "price_sar": 992,
-          "carrier": "القاهرة للنقل الجوي",
-          "stops": 0
-        },
-        "2027-01-04": {
-          "outbound_date": "2027-01-04",
-          "return_date": "2027-01-09",
-          "price_sar": 979,
-          "carrier": "طيران أديل",
-          "stops": 0
-        },
-        "2027-01-07": {
-          "outbound_date": "2027-01-07",
-          "return_date": "2027-01-12",
-          "price_sar": 1213,
-          "carrier": "فلاي بلس",
-          "stops": 0
-        },
-        "2027-01-10": {
-          "outbound_date": "2027-01-10",
-          "return_date": "2027-01-15",
-          "price_sar": 1235,
-          "carrier": "فلاي بلس",
-          "stops": 0
-        },
-        "2027-01-13": {
-          "outbound_date": "2027-01-13",
-          "return_date": "2027-01-18",
-          "price_sar": 994,
-          "carrier": "طيران أديل",
-          "stops": 0
-        },
-        "2027-01-16": {
-          "outbound_date": "2027-01-16",
-          "return_date": "2027-01-21",
-          "price_sar": 1062,
-          "carrier": "فلاي بلس",
-          "stops": 0
-        },
-        "2027-01-19": {
-          "outbound_date": "2027-01-19",
-          "return_date": "2027-01-24",
-          "price_sar": 1013,
-          "carrier": "Riyadh Air",
-          "stops": 0
-        },
-        "2027-01-22": {
-          "outbound_date": "2027-01-22",
-          "return_date": "2027-01-27",
-          "price_sar": 942,
-          "carrier": "القاهرة للنقل الجوي",
-          "stops": 0
-        },
-        "2027-01-25": {
-          "outbound_date": "2027-01-25",
-          "return_date": "2027-01-30",
-          "price_sar": 938,
-          "carrier": "طيران أديل",
-          "stops": 0
-        },
-        "2027-01-28": {
-          "outbound_date": "2027-01-28",
-          "return_date": "2027-02-02",
-          "price_sar": 907,
-          "carrier": "طيران أديل",
-          "stops": 0
-        },
-        "2027-01-31": {
-          "outbound_date": "2027-01-31",
-          "return_date": "2027-02-05",
-          "price_sar": 751,
-          "carrier": "طيران أديل",
-          "stops": 0
-        }
-      }
+      "best": null,
+      "days": {}
     }
   }
 }
